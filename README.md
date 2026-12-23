@@ -1,5 +1,7 @@
 # aiperf-agent
 
+中文使用说明见 [README.zh-CN.md](README.zh-CN.md)。
+
 MCP orchestration service for AIPerf Kubernetes benchmarks.
 
 The server accepts benchmark tools from an MCP client such as Codex, creates a
